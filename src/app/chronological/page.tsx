@@ -5,13 +5,13 @@ import { ArrowLeft } from 'lucide-react';
 
 export default function ChronologicalPage() {
   return (
-    <div className="min-h-screen bg-neutral-50">
+    <div className="min-h-screen bg-sepia-50">
       {/* Header */}
-      <section className="bg-gradient-to-br from-neutral-900 via-neutral-800 to-neutral-900 text-white py-20">
+      <section className="bg-gradient-to-br from-brown-950 via-brown-900 to-brown-950 text-white py-20">
         <div className="section-container">
           <Link 
             href="/" 
-            className="inline-flex items-center text-neutral-300 hover:text-white mb-6 transition-colors"
+            className="inline-flex items-center text-sepia-300 hover:text-white mb-6 transition-colors"
           >
             <ArrowLeft className="w-4 h-4 mr-2" />
             Back to Home
@@ -21,35 +21,35 @@ export default function ChronologicalPage() {
             Chronological Timeline
           </h1>
           <div className="accent-line mb-6" />
-          <p className="text-xl text-neutral-300 max-w-3xl leading-relaxed">
+          <p className="text-xl text-sepia-200 max-w-3xl leading-relaxed">
             Follow Rizal's journey through London from his arrival in May 1888 to his departure 
             in March 1889. Each event links to thematic sections for deeper exploration.
           </p>
           
-          <div className="mt-8 flex items-center gap-6 text-sm">
+          <div className="mt-8 flex flex-wrap items-center gap-6 text-sm">
             <div className="flex items-center gap-2">
               <div className="w-3 h-3 rounded-full bg-blue-400" />
-              <span className="text-neutral-300">Arrival/Departure</span>
+              <span className="text-sepia-200">Arrival/Departure</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-3 h-3 rounded-full bg-purple-400" />
-              <span className="text-neutral-300">People</span>
+              <span className="text-sepia-200">People</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-3 h-3 rounded-full bg-green-400" />
-              <span className="text-neutral-300">Research</span>
+              <span className="text-sepia-200">Research</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-3 h-3 rounded-full bg-pink-400" />
-              <span className="text-neutral-300">Art</span>
+              <span className="text-sepia-200">Art</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-3 h-3 rounded-full bg-orange-400" />
-              <span className="text-neutral-300">Politics</span>
+              <span className="text-sepia-200">Politics</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-3 h-3 rounded-full bg-amber-400" />
-              <span className="text-neutral-300">Personal</span>
+              <span className="text-sepia-200">Personal</span>
             </div>
           </div>
         </div>
@@ -63,25 +63,6 @@ export default function ChronologicalPage() {
               <TimelineEventCard key={event.id} event={event} />
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="section-container py-16">
-        <div className="bg-gradient-to-r from-primary-600 to-primary-700 rounded-2xl p-12 text-center text-white">
-          <h2 className="text-3xl font-display font-bold mb-4">
-            Explore Deeper
-          </h2>
-          <p className="text-lg mb-8 max-w-2xl mx-auto">
-            Discover the thematic sections to understand the different aspects of 
-            Rizal's London experience in greater detail.
-          </p>
-          <Link
-            href="/thematic"
-            className="inline-flex items-center px-8 py-4 bg-white text-primary-600 font-semibold rounded-lg hover:bg-neutral-100 transition-colors"
-          >
-            View Thematic Sections
-          </Link>
         </div>
       </section>
     </div>

@@ -5,13 +5,13 @@ import { ArrowLeft, Users } from 'lucide-react';
 
 export default function PeoplePage() {
   return (
-    <div className="min-h-screen bg-neutral-50">
+    <div className="min-h-screen bg-sepia-50">
       {/* Header */}
-      <section className="bg-gradient-to-br from-purple-900 via-purple-800 to-neutral-900 text-white py-20">
+      <section className="bg-gradient-to-br from-purple-900 via-brown-900 to-brown-950 text-white py-20">
         <div className="section-container">
           <Link 
             href="/thematic" 
-            className="inline-flex items-center text-neutral-300 hover:text-white mb-6 transition-colors"
+            className="inline-flex items-center text-sepia-300 hover:text-white mb-6 transition-colors"
           >
             <ArrowLeft className="w-4 h-4 mr-2" />
             Back to Themes
@@ -24,7 +24,7 @@ export default function PeoplePage() {
             </h1>
           </div>
           <div className="accent-line mb-6" />
-          <p className="text-xl text-neutral-300 max-w-3xl leading-relaxed">
+          <p className="text-xl text-sepia-200 max-w-3xl leading-relaxed">
             During his 10 months in London, Rizal formed meaningful connections with intellectuals, 
             fellow reformists, and the Beckett family. These relationships shaped his work and 
             personal life in profound ways.
@@ -35,17 +35,17 @@ export default function PeoplePage() {
       {/* Introduction */}
       <section className="section-container py-12">
         <div className="max-w-4xl mx-auto">
-          <div className="bg-white rounded-xl p-8 shadow-md">
-            <h2 className="text-2xl font-display font-bold text-neutral-900 mb-4">
+          <div className="bg-sepia-100 rounded-xl p-8 shadow-md border-2 border-sepia-300">
+            <h2 className="text-2xl font-display font-bold text-brown-900 mb-4">
               Intellectual Circle & Personal Connections
             </h2>
-            <p className="text-neutral-700 leading-relaxed mb-4">
+            <p className="text-brown-700 leading-relaxed mb-4">
               London's intellectual atmosphere provided Rizal with mentors, collaborators, and friends 
               who supported his research and political activities. From distinguished orientalists at 
               the British Museum to fellow Filipino reformists visiting from Spain, these connections 
               were crucial to his mission.
             </p>
-            <p className="text-neutral-700 leading-relaxed">
+            <p className="text-brown-700 leading-relaxed">
               His relationship with the Beckett family, particularly Gertrude, added a deeply personal 
               dimension to his London experience, ultimately forcing him to choose between personal 
               happiness and national duty.
@@ -56,7 +56,7 @@ export default function PeoplePage() {
 
       {/* People Grid */}
       <section className="section-container py-12">
-        <h2 className="text-3xl font-display font-bold text-neutral-900 mb-8 text-center">
+        <h2 className="text-3xl font-display font-bold text-brown-900 mb-8 text-center">
           Key Figures
         </h2>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -68,25 +68,25 @@ export default function PeoplePage() {
 
       {/* Network Overview */}
       <section className="section-container py-12">
-        <div className="bg-neutral-900 rounded-2xl p-12 text-center text-white">
+        <div className="bg-brown-950 rounded-2xl p-12 text-center text-white border-2 border-brown-800">
           <h2 className="text-3xl font-display font-bold mb-4">
             Network of Connections
           </h2>
-          <p className="text-lg mb-8 max-w-2xl mx-auto text-neutral-300">
+          <p className="text-lg mb-8 max-w-2xl mx-auto text-sepia-200">
             These individuals were interconnected, forming a network of support, 
             mentorship, and collaboration that enabled Rizal's scholarly and political work.
           </p>
           <div className="flex flex-wrap justify-center gap-4 text-sm">
-            <div className="bg-neutral-800 px-4 py-2 rounded-full">
+            <div className="bg-brown-900 px-4 py-2 rounded-full border border-sepia-700">
               Mentors & Guides
             </div>
-            <div className="bg-neutral-800 px-4 py-2 rounded-full">
+            <div className="bg-brown-900 px-4 py-2 rounded-full border border-sepia-700">
               Fellow Reformists
             </div>
-            <div className="bg-neutral-800 px-4 py-2 rounded-full">
+            <div className="bg-brown-900 px-4 py-2 rounded-full border border-sepia-700">
               Personal Connections
             </div>
-            <div className="bg-neutral-800 px-4 py-2 rounded-full">
+            <div className="bg-brown-900 px-4 py-2 rounded-full border border-sepia-700">
               Defenders from Home
             </div>
           </div>

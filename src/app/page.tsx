@@ -74,32 +74,32 @@ export default function HomePage() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="text-center p-6 rounded-xl bg-neutral-100 hover:bg-neutral-200 transition-colors">
-              <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary-100 flex items-center justify-center">
-                <BookOpen className="w-8 h-8 text-primary-600" />
+            <div className="text-center p-6 rounded-xl bg-sepia-100 hover:bg-sepia-200 transition-colors border border-sepia-300">
+              <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-sepia-200 flex items-center justify-center">
+                <BookOpen className="w-8 h-8 text-sepia-700" />
               </div>
               <h3 className="font-display font-semibold text-xl mb-3">English Language</h3>
-              <p className="text-neutral-700 leading-relaxed">
+              <p className="text-brown-700 leading-relaxed">
                 To improve his knowledge of the English language and engage with British scholarship
               </p>
             </div>
 
-            <div className="text-center p-6 rounded-xl bg-neutral-100 hover:bg-neutral-200 transition-colors">
-              <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary-100 flex items-center justify-center">
-                <Users className="w-8 h-8 text-primary-600" />
+            <div className="text-center p-6 rounded-xl bg-sepia-100 hover:bg-sepia-200 transition-colors border border-sepia-300">
+              <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-sepia-200 flex items-center justify-center">
+                <Users className="w-8 h-8 text-sepia-700" />
               </div>
               <h3 className="font-display font-semibold text-xl mb-3">British Museum</h3>
-              <p className="text-neutral-700 leading-relaxed">
+              <p className="text-brown-700 leading-relaxed">
                 To study and annotate the rare copy of Morga's "Sucesos de las Islas Filipinas"
               </p>
             </div>
 
-            <div className="text-center p-6 rounded-xl bg-neutral-100 hover:bg-neutral-200 transition-colors">
-              <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-primary-100 flex items-center justify-center">
-                <Globe className="w-8 h-8 text-primary-600" />
+            <div className="text-center p-6 rounded-xl bg-sepia-100 hover:bg-sepia-200 transition-colors border border-sepia-300">
+              <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-sepia-200 flex items-center justify-center">
+                <Globe className="w-8 h-8 text-sepia-700" />
               </div>
               <h3 className="font-display font-semibold text-xl mb-3">Safe Haven</h3>
-              <p className="text-neutral-700 leading-relaxed">
+              <p className="text-brown-700 leading-relaxed">
                 London was a sanctuary from Spanish tyranny, allowing him to work freely
               </p>
             </div>
@@ -108,11 +108,11 @@ export default function HomePage() {
       </section>
 
       {/* Explore Themes Section */}
-      <section className="section-container py-20 bg-neutral-100">
+      <section className="section-container py-20 bg-brown-100">
         <div className="text-center mb-16">
           <h2 className="section-title text-center mb-4">Explore by Theme</h2>
           <div className="accent-line mx-auto mb-6" />
-          <p className="text-lg text-neutral-600 max-w-2xl mx-auto">
+          <p className="text-lg text-brown-700 max-w-2xl mx-auto">
             Discover different aspects of Rizal's London experience through six thematic sections
           </p>
         </div>
@@ -124,27 +124,28 @@ export default function HomePage() {
               <Link
                 key={section.id}
                 href={section.href}
-                className="group bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2"
+                className="group bg-sepia-100 rounded-xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border-2 border-sepia-300"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
-                <div className="relative h-56 overflow-hidden bg-neutral-200">
+                <div className="relative h-56 overflow-hidden bg-brown-200">
                   <Image
                     src={section.image}
                     alt={section.title}
                     fill
-                    className="object-cover group-hover:scale-110 transition-transform duration-500"
+                    className="object-cover object-center group-hover:scale-110 transition-transform duration-500"
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    style={{ filter: 'sepia(0.15)' }}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-neutral-900/80 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-brown-950/80 to-transparent" />
                   <div className="absolute bottom-4 left-4">
-                    <Icon className="w-8 h-8 text-primary-400" />
+                    <Icon className="w-8 h-8 text-sepia-400" />
                   </div>
                 </div>
                 <div className="p-6">
-                  <h3 className="font-display font-bold text-xl mb-2 group-hover:text-primary-600 transition-colors">
+                  <h3 className="font-display font-bold text-xl mb-2 group-hover:text-sepia-700 transition-colors">
                     {section.title}
                   </h3>
-                  <p className="text-neutral-600 leading-relaxed text-sm">
+                  <p className="text-brown-700 leading-relaxed text-sm">
                     {section.description}
                   </p>
                 </div>
@@ -156,34 +157,13 @@ export default function HomePage() {
         <div className="text-center mt-12">
           <Link
             href="/thematic"
-            className="inline-flex items-center px-6 py-3 bg-primary-600 hover:bg-primary-700 text-white font-semibold rounded-lg transition-colors"
+            className="inline-flex items-center px-6 py-3 bg-sepia-600 hover:bg-sepia-700 text-white font-semibold rounded-lg transition-colors border-2 border-sepia-500"
           >
             View All Themes
           </Link>
         </div>
       </section>
 
-      {/* Quick Stats */}
-      <section className="section-container py-20">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-          <div className="text-center">
-            <div className="text-5xl font-display font-bold text-primary-600 mb-2">10</div>
-            <div className="text-neutral-600 font-medium">Months in London</div>
-          </div>
-          <div className="text-center">
-            <div className="text-5xl font-display font-bold text-primary-600 mb-2">6</div>
-            <div className="text-neutral-600 font-medium">Major Sculptures</div>
-          </div>
-          <div className="text-center">
-            <div className="text-5xl font-display font-bold text-primary-600 mb-2">5+</div>
-            <div className="text-neutral-600 font-medium">Articles Written</div>
-          </div>
-          <div className="text-center">
-            <div className="text-5xl font-display font-bold text-primary-600 mb-2">1</div>
-            <div className="text-neutral-600 font-medium">Annotated Masterwork</div>
-          </div>
-        </div>
-      </section>
     </>
   );
 }

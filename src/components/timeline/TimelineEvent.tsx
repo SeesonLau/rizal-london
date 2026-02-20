@@ -41,35 +41,36 @@ const TimelineEventCard: React.FC<TimelineEventCardProps> = ({ event }) => {
         <div className={`w-12 h-12 rounded-full flex items-center justify-center border-2 ${colorClass} relative z-10 group-hover:scale-110 transition-transform`}>
           <Icon className="w-6 h-6" />
         </div>
-        <div className="w-0.5 h-full bg-neutral-300 -mt-2" />
+        <div className="w-0.5 h-full bg-sepia-300 -mt-2" />
       </div>
 
       {/* Event Content */}
       <div className="flex-1 pb-12">
-        <div className="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden hover:-translate-y-1">
+        <div className="bg-sepia-100 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden hover:-translate-y-1 border-2 border-sepia-300">
           {event.image && (
-            <div className="relative h-48 bg-neutral-200">
+            <div className="relative w-full aspect-square bg-brown-200 overflow-hidden">
               <Image
                 src={event.image}
                 alt={event.title}
                 fill
-                className="object-cover"
+                className="object-cover object-center"
                 sizes="(max-width: 768px) 100vw, 50vw"
+                style={{ filter: 'sepia(0.1)' }}
               />
             </div>
           )}
           
           <div className="p-6">
-            <div className="flex items-center gap-2 text-sm text-neutral-500 mb-2">
+            <div className="flex items-center gap-2 text-sm text-brown-600 mb-2">
               <Calendar className="w-4 h-4" />
-              <time dateTime={event.date}>{formatDate(event.date)}</time>
+              <time dateTime={event.date} className="font-semibold">{formatDate(event.date)}</time>
             </div>
 
-            <h3 className="font-display font-bold text-2xl text-neutral-900 mb-3">
+            <h3 className="font-display font-bold text-2xl text-brown-900 mb-3">
               {event.title}
             </h3>
 
-            <p className="text-neutral-700 leading-relaxed mb-4">
+            <p className="text-brown-700 leading-relaxed mb-4">
               {event.description}
             </p>
 
@@ -79,7 +80,7 @@ const TimelineEventCard: React.FC<TimelineEventCardProps> = ({ event }) => {
                   <Link
                     key={index}
                     href={link.href}
-                    className="inline-flex items-center text-sm font-medium text-primary-600 hover:text-primary-700 hover:underline"
+                    className="inline-flex items-center text-sm font-medium text-sepia-700 hover:text-sepia-900 hover:underline"
                   >
                     {link.text}
                   </Link>
